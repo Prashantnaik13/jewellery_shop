@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aurum Palace Jewellery">
+  <defs>
+    <linearGradient id="gold" x1="14" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.45" stop-color="#d6a14a"/>
+      <stop offset="1" stop-color="#9b6424"/>
+    </linearGradient>
+    <linearGradient id="maroon" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7a1c43"/>
+      <stop offset="1" stop-color="#2a0f1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#maroon)"/>
+  <path d="M32 9 49 25 32 55 15 25 32 9Z" fill="url(#gold)"/>
+  <path d="M15 25h34M24 25l8 30 8-30M24 25l8-16 8 16" fill="none" stroke="#fff7df" stroke-width="2" stroke-linejoin="round" opacity="0.75"/>
+  <circle cx="32" cy="32" r="10" fill="#5b1430" opacity="0.92"/>
+  <text x="32" y="36.5" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#f7d990">AP</text>
+</svg>

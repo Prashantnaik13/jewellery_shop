@@ -1,0 +1,16 @@
+{
+  "name": "Aurum Palace Jewellery",
+  "short_name": "Aurum Palace",
+  "description": "Premium jewellery shopping website",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#5b1430",
+  "background_color": "#fffaf3",
+  "display": "standalone"
+}
